@@ -1,0 +1,14 @@
+fastapi>=0.170,<1
+uvicorn[standard]>=0.58,<1
+pydantic>=2.14,<3
+pydantic-settings>=2.16,<3
+python-dotenv>=1.2,<2
+httpx>=0.28,<1
+pytest>=9,<10
+langchain>=1.7,<2
+langgraph>=1.3,<2
+# Keep only the line for your provider if you like
+langchain-google-genai>=4.6,<5
+langchain-openai>=1.8,<2
+langchain-anthropic>=1.9,<2
+langchain-groq>=1.2,<2
