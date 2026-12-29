@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Buddy</title>
+  <link rel="stylesheet" href="buddy.css">
+</head>
+<body data-state="off">
+  <button id="face" aria-label="Start or stop listening">
+    <span class="antenna"></span>
+    <span class="eye"></span><span class="eye"></span>
+    <span class="mouth"></span>
+  </button>
+  <p id="status" aria-live="polite">Click my face to start</p>
+  <div id="log"></div>
+  <div class="row">
+    <input id="text" placeholder="Or type here and press Enter" aria-label="Message">
+  </div>
+  <details id="settings">
+    <summary>Settings</summary>
+    <input id="token" type="password" placeholder="BUDDY_API_TOKEN from .env" aria-label="API token">
+    <button id="save">Save token</button>
+  </details>
+  <script src="buddy.js"></script>
+</body>
+</html>

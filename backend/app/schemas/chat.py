@@ -6,6 +6,8 @@ class ChatRequest(BaseModel):
 
     session_id: str = Field(min_length=1, max_length=64, pattern=r"^[A-Za-z0-9_-]+$")
     message: str = Field(min_length=1, max_length=4000)
+    # Letters, digits, spaces, apostrophes and hyphens only: it goes into the prompt
+    nickname: str | None = Field(default=None, pattern=r"^[^\W\d_][\w '-]{0,23}$")
 
 
 class ChatResponse(BaseModel):

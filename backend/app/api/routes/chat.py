@@ -17,7 +17,7 @@ async def chat(
     service: Annotated[ChatService, Depends(get_chat_service)],
 ) -> ChatResponse:
     try:
-        reply = await service.reply(body.session_id, body.message)
+        reply = await service.reply(body.session_id, body.message, body.nickname)
     except Exception:
         logger.exception("Chat failed")
         raise HTTPException(
